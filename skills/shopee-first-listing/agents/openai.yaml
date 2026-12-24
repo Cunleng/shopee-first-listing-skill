@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee First · 三平台汽配上架"
+  short_description: "核对实物和库存，准备 Shopee 草稿，再逐规格关联及复制到两站"
+  default_prompt: "请使用 $shopee-first-listing，先只读核对本批配套、图片、库存与重复风险，列出待确认项，暂不写入或发布。"

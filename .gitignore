@@ -1,0 +1,22 @@
+# Keep working copies, exports, credentials and media outside this project.
+.env
+.env.*
+*.local.*
+/private/
+/runs/
+/exports/
+/outputs/
+*.xlsx
+*.xls
+*.csv
+!skills/shopee-first-listing/assets/variations.csv
+!skills/shopee-first-listing/assets/components.csv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pdf
+*.zip
+*.log
+.DS_Store
+Thumbs.db
